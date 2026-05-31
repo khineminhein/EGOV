@@ -1,0 +1,401 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BODY FIX */
+body {
+    margin: 0;
+    min-height: 100vh;
+    background: url('login.png') no-repeat center center/cover;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(245, 245, 220, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 10px 40px;
+    width: 85%;
+    margin: 20px auto;
+    border-radius: 50px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+
+  
+  
+}
+
+.logo img {
+    height: 40px;
+}
+
+/* NAV LINKS */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #4169E1;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #00BFFF;
+}
+
+/* DROPDOWN */
+.dropdown {
+    position: relative;
+}
+
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background: white;
+    min-width: 150px;
+    border-radius: 10px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    list-style: none;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+.dropdown-menu li a {
+    display: block;
+    padding: 10px 15px;
+    color: #333;
+}
+
+.dropdown-menu li a:hover {
+    background: #f1f1f1;
+    color: skyblue;
+}
+
+/* LOGIN BOX CENTER */
+.login-box {
+    width: 300px;
+    background: white;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    text-align: center;
+
+    position: absolute;
+    top: 55%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+
+.login-box h2 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* INPUTS */
+.input-box {
+    margin: 12px 0;
+}
+
+.input-box input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+/* BUTTONS */
+button {
+    width: 100%;
+    padding: 12px;
+    margin-top: 15px;
+    border: none;
+    border-radius: 8px;
+    background: #6c63ff;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #574bdb;
+}
+button a{
+    text-decoration: none;
+    color: white;
+}
+
+.back-btn {
+    background: #555;
+}
+
+.back-btn:hover {
+    background: #333;
+}
+
+/* LOGIN BUTTON */
+.boton {
+    background: #4169E1;
+    color: white !important;
+    padding: 10px 25px;
+    border-radius: 25px;
+}
+
+.boton:hover {
+    background: #2ecc71;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN FOR ALL DEVICES
+========================================= */
+
+/* Large Screens (1200px and below) */
+@media (max-width: 1200px) {
+
+    .hero {
+        padding: 0 30px;
+    }
+
+    .hero-image {
+        width: 450px;
+        height: 320px;
+    }
+
+    .hero-text h1 {
+        font-size: 2.7rem;
+    }
+}
+
+
+/* Tablets & Small Laptops */
+@media (max-width: 992px) {
+
+    .navbar {
+        width: 92%;
+        padding: 12px 25px;
+    }
+
+    .hero-flex-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+    }
+
+    .hero-text h1 {
+        font-size: 2.4rem;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-container {
+        gap: 30px;
+    }
+}
+
+
+/* Tablets */
+@media (max-width: 768px) {
+
+    body{
+        overflow-x: hidden;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        width: 95%;
+        border-radius: 20px;
+        padding: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 0 20px;
+        margin: 40px auto;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .hero-text .subtitle {
+        font-size: 1rem;
+    }
+
+    .hero-description,
+    .hero-description1 {
+        margin: 20px 0;
+        padding: 25px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-box {
+        margin: 10px 0;
+    }
+
+    .btn,
+    .bton {
+        font-size: 16px;
+        padding: 12px 25px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-colabout {
+        padding-right: 0;
+    }
+
+    .footer-colabout h3 {
+        justify-content: center;
+    }
+}
+
+
+/* Mobile Phones */
+@media (max-width: 576px) {
+
+    .logo img {
+        height: 35px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 10px;
+    }
+
+    .dropdown-menu {
+        position: static;
+        width: 100%;
+        margin-top: 10px;
+        box-shadow: none;
+    }
+
+    .hero-text h1 {
+        font-size: 1.7rem;
+        line-height: 1.3;
+    }
+
+    .hero-text .subtitle {
+        font-size: 0.95rem;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .hero-description,
+    .hero-description1 {
+        font-size: 0.95rem;
+        padding: 20px;
+    }
+
+    .btn,
+    .bton {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .feature-box {
+        padding: 20px;
+    }
+
+    .feature-box .icon {
+        font-size: 32px;
+    }
+
+    .feature-box h3 {
+        font-size: 1.1rem;
+    }
+
+    .footer {
+        padding: 30px 15px 15px;
+    }
+
+    .footer-col h3,
+    .footer-colabout h3 {
+        font-size: 22px;
+    }
+
+    .footer-col p,
+    .footer-col li {
+        font-size: 13px;
+    }
+
+    .footer-bottom {
+        font-size: 11px;
+    }
+}
+
+
+/* Small Phones */
+@media (max-width: 400px) {
+
+    .hero-text h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero-description,
+    .hero-description1 {
+        padding: 15px;
+    }
+
+    .btn,
+    .bton {
+        font-size: 14px;
+        padding: 10px 20px;
+    }
+
+    .feature-box {
+        padding: 15px;
+    }
+}
+.signup-link{
+    margin-top:15px;
+    font-size:14px;
+}
+
+.signup-link a{
+    color:#4169E1;
+    text-decoration:none;
+    font-weight:bold;
+}

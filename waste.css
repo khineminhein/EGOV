@@ -1,0 +1,472 @@
+body {
+      font-family: Arial, sans-serif;
+      
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      background-image: url('8d604b49333cf5bfada7b3e4dd12a599.jpg');
+      background-size: cover;
+  }
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(245, 245, 220, 0.8);
+    backdrop-filter: blur(10px);
+    padding: 10px 40px;
+    width: 85%; 
+    margin: 20px auto;
+    border-radius: 50px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 20px;
+    z-index: 1000;
+}
+
+.logo img {
+    height: 40px; 
+    width: auto;
+}
+
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px; 
+    align-items: center;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #4169E1;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #00BFFF;
+}
+
+
+.dropdown {
+    position: relative;
+}
+
+
+.dropdown-menu {
+    display: none; 
+    position: absolute;
+    top: 100%;   
+    left: 0;
+    background-color: white;
+    min-width: 150px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.1);
+    border-radius: 10px;
+    padding: 10px 0;
+    list-style: none;
+
+}
+
+.dropdown-menu li a {
+    color: #333;
+    padding: 10px 20px;
+    display: block;
+    font-size: 14px;
+}
+
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+
+.dropdown-menu li a:hover {
+    background-color: #f1f1f1;
+    color: skyblue;
+}
+
+
+.boton {
+    background: #4169E1;
+    color: white ;
+    padding: 10px 25px;
+    border-radius: 25px;
+    transition: 0.3s;
+}
+
+.boton:hover {
+    background: #2ecc71;
+    box-shadow: 0 4px 10px rgba(46, 204, 113, 0.3);
+}
+.boton {
+    background: #4169E1;
+    color: white !important;
+    border-radius: 25px;
+    text-decoration: none;
+    display: inline-block; 
+    transition: 0.3s;
+    font-size: 16px;     
+}
+
+.boton:hover {
+    background: #2ecc71;
+    transform: none;   
+}
+
+.footer {
+  background-color: #34495e;
+  color: white;
+  padding: 40px 20px 20px 20px; 
+  font-family: sans-serif;
+}
+
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;     
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: 0 auto;      
+}
+
+
+.footer-col {
+  flex: 1;              
+  min-width: 250px;     
+  margin-bottom: 20px;
+}
+
+
+.footer-col h3 {
+  color: skyblue;
+  margin-bottom: 15px;
+  transition: 0.3s;    
+}
+
+.footer-col h3:hover {
+  color: #f1c40f;
+}
+
+
+.footer-col p, 
+.footer-col li {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.footer-col ul {
+  list-style: none;    
+  padding: 0;
+}
+
+.footer-col a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-col a:hover {
+  color: #f1c40f;
+}
+
+.footer-colabout {
+    padding-right: 40px;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    text-align: left;
+}
+
+
+.footer-colabout h3 {
+    display: flex;
+    align-items: center; 
+    gap: 10px;           
+    margin-bottom: 15px; 
+    font-size: 30px;
+    color: springgreen;
+}
+
+.footer-colabout h3:hover{
+    color: #f1c40f;
+    transition: 0.3s ease;
+}
+
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #5d6d7e;
+  font-size: 12px;
+}
+  
+.con1{
+    background-color: rgb(2, 40, 97);
+    text-align: center;
+    color: white;
+}
+
+    .list {
+      max-width: 500px;
+      margin: 0 auto;
+    }
+    .item1, .item2, .item3, .item4, .item5 {
+      display: flex;
+      align-items: center;
+      background: white; 
+      padding: 15px;
+      margin: 10px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px black;
+      
+    }
+.item1:hover, .item2:hover, .item3:hover, .item4:hover, .item5:hover, .item6:hover {
+      background-color: #c7cdcd;
+    }
+  
+    .bill{
+        text-align: center;
+        color: black;
+        margin-left:-300px;
+    }
+   .bill-text {
+        font-size: 18px;
+        color: black;
+        margin-right:auto;
+    }
+    
+
+
+/* =========================================
+   RESPONSIVE DESIGN FOR ALL DEVICES
+========================================= */
+
+/* Large Screens (1200px and below) */
+@media (max-width: 1200px) {
+
+    .hero {
+        padding: 0 30px;
+    }
+
+    .hero-image {
+        width: 450px;
+        height: 320px;
+    }
+
+    .hero-text h1 {
+        font-size: 2.7rem;
+    }
+}
+
+
+/* Tablets & Small Laptops */
+@media (max-width: 992px) {
+
+    .navbar {
+        width: 92%;
+        padding: 12px 25px;
+    }
+
+    .hero-flex-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+    }
+
+    .hero-text h1 {
+        font-size: 2.4rem;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-container {
+        gap: 30px;
+    }
+}
+
+
+/* Tablets */
+@media (max-width: 768px) {
+
+    body{
+        overflow-x: hidden;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        width: 95%;
+        border-radius: 20px;
+        padding: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 0 20px;
+        margin: 40px auto;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .hero-text .subtitle {
+        font-size: 1rem;
+    }
+
+    .hero-description,
+    .hero-description1 {
+        margin: 20px 0;
+        padding: 25px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-box {
+        margin: 10px 0;
+    }
+
+    .btn,
+    .bton {
+        font-size: 16px;
+        padding: 12px 25px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-colabout {
+        padding-right: 0;
+    }
+
+    .footer-colabout h3 {
+        justify-content: center;
+    }
+}
+
+
+/* Mobile Phones */
+@media (max-width: 576px) {
+
+    .logo img {
+        height: 35px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 10px;
+    }
+
+    .dropdown-menu {
+        position: static;
+        width: 100%;
+        margin-top: 10px;
+        box-shadow: none;
+    }
+
+    .hero-text h1 {
+        font-size: 1.7rem;
+        line-height: 1.3;
+    }
+
+    .hero-text .subtitle {
+        font-size: 0.95rem;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .hero-description,
+    .hero-description1 {
+        font-size: 0.95rem;
+        padding: 20px;
+    }
+
+    .btn,
+    .bton {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .feature-box {
+        padding: 20px;
+    }
+
+    .feature-box .icon {
+        font-size: 32px;
+    }
+
+    .feature-box h3 {
+        font-size: 1.1rem;
+    }
+
+    .footer {
+        padding: 30px 15px 15px;
+    }
+
+    .footer-col h3,
+    .footer-colabout h3 {
+        font-size: 22px;
+    }
+
+    .footer-col p,
+    .footer-col li {
+        font-size: 13px;
+    }
+
+    .footer-bottom {
+        font-size: 11px;
+    }
+}
+
+
+/* Small Phones */
+@media (max-width: 400px) {
+
+    .hero-text h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero-description,
+    .hero-description1 {
+        padding: 15px;
+    }
+
+    .btn,
+    .bton {
+        font-size: 14px;
+        padding: 10px 20px;
+    }
+
+    .feature-box {
+        padding: 15px;
+    }
+}

@@ -1,0 +1,401 @@
+body {
+      margin: 0;
+      min-height: 100vh;
+      font-family: Arial, sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background-color: #3b2f63;
+      color: #222;
+    }
+    .payment {
+      background: rgba(255, 255, 255, 0.97);
+      padding: 30px 24px;
+      border-radius: 16px;
+      width: 400px;
+      max-width: 92vw;
+    }
+    .payment h2 {
+      text-align: center;
+      color: #1f2937;
+      margin-bottom: 8px;
+    }
+    .payment p {
+      text-align: center;
+      font-size: 14px;
+      color: #55606a;
+      margin-bottom: 18px;
+    }
+    label {
+      display: block;
+      margin-top: 16px;
+      color: #2d3748;
+    }
+    input {
+      width: 92%;
+      padding: 12px 14px;
+      margin-top: 6px;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      font-size: 15px;
+    }
+    input:focus {
+      border-color: #7c3aed;
+      box-shadow: 0 0 0 4px rgba(124, 58, 237, 0.08);
+    }
+    .form {
+      background-color: #f8fafc;
+      padding: 22px;
+      border-radius: 14px;
+      width: 100%;
+      border: 1px solid #d1d5db;
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin-left: -23px;
+    }
+    .pay,
+    .back {
+      display:flex;
+      align-items: center;
+      justify-content: center;
+      width: 330px;
+      padding: 12px 16px;
+      border-radius: 10px;
+      text-decoration: none;
+      font-size: 16px;
+      font-weight: 700;
+      transition: all 0.2s ease;
+      
+    }
+    .pay {
+      background-color: #007bff;
+      color: #ffffff;
+      border: 1px solid transparent;
+      margin-right: 12px;
+    }
+    .pay:hover {
+      background-color: #0056d6;
+      transform: translateY(-1px);
+      box-shadow: 0 10px 20px rgba(0, 123, 255, 0.18);
+    }
+    .back {
+      background-color: #6c757d;
+      color: #ffffff;
+      border: 1px solid transparent;
+    }
+    .back:hover {
+      background-color: #5a6268;
+      transform: translateY(-1px);
+      box-shadow: 0 10px 20px rgba(108, 117, 125, 0.18);
+    }
+     .footer {
+  background-color: #34495e;
+  color: white;
+  padding: 40px 20px 20px 20px; 
+  font-family: sans-serif;
+}
+
+
+.footer-container {
+  display: flex;
+  flex-wrap: wrap;     
+  justify-content: space-between;
+  max-width: 1100px;
+  margin: 0 auto;      
+}
+
+
+.footer-col {
+  flex: 1;              
+  min-width: 250px;     
+  margin-bottom: 20px;
+}
+
+
+.footer-col h3 {
+  color: skyblue;
+  margin-bottom: 15px;
+  transition: 0.3s;    
+}
+
+.footer-col h3:hover {
+  color: #f1c40f;
+}
+
+
+.footer-col p, 
+.footer-col li {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.footer-col ul {
+  list-style: none;    
+  padding: 0;
+}
+
+.footer-col a {
+  color: white;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+.footer-col a:hover {
+  color: #f1c40f;
+}
+
+.footer-colabout{
+    padding-right: 40px;
+}
+
+.footer-colabout h3{
+    color: skyblue;
+}
+.footer-colabout h3:hover{
+    color: #f1c40f;
+    transition: 0.3s ease;
+}
+
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #5d6d7e;
+  font-size: 12px;
+}
+
+/* =========================================
+   RESPONSIVE DESIGN FOR ALL DEVICES
+========================================= */
+
+/* Large Screens (1200px and below) */
+@media (max-width: 1200px) {
+
+    .hero {
+        padding: 0 30px;
+    }
+
+    .hero-image {
+        width: 450px;
+        height: 320px;
+    }
+
+    .hero-text h1 {
+        font-size: 2.7rem;
+    }
+}
+
+
+/* Tablets & Small Laptops */
+@media (max-width: 992px) {
+
+    .navbar {
+        width: 92%;
+        padding: 12px 25px;
+    }
+
+    .hero-flex-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+    }
+
+    .hero-text h1 {
+        font-size: 2.4rem;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-container {
+        gap: 30px;
+    }
+}
+
+
+/* Tablets */
+@media (max-width: 768px) {
+
+    body{
+        overflow-x: hidden;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        width: 95%;
+        border-radius: 20px;
+        padding: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 0 20px;
+        margin: 40px auto;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .hero-text .subtitle {
+        font-size: 1rem;
+    }
+
+    .hero-description,
+    .hero-description1 {
+        margin: 20px 0;
+        padding: 25px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-box {
+        margin: 10px 0;
+    }
+
+    .btn,
+    .bton {
+        font-size: 16px;
+        padding: 12px 25px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-colabout {
+        padding-right: 0;
+    }
+
+    .footer-colabout h3 {
+        justify-content: center;
+    }
+}
+
+
+/* Mobile Phones */
+@media (max-width: 576px) {
+
+    .logo img {
+        height: 35px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 10px;
+    }
+
+    .dropdown-menu {
+        position: static;
+        width: 100%;
+        margin-top: 10px;
+        box-shadow: none;
+    }
+
+    .hero-text h1 {
+        font-size: 1.7rem;
+        line-height: 1.3;
+    }
+
+    .hero-text .subtitle {
+        font-size: 0.95rem;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .hero-description,
+    .hero-description1 {
+        font-size: 0.95rem;
+        padding: 20px;
+    }
+
+    .btn,
+    .bton {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .feature-box {
+        padding: 20px;
+    }
+
+    .feature-box .icon {
+        font-size: 32px;
+    }
+
+    .feature-box h3 {
+        font-size: 1.1rem;
+    }
+
+    .footer {
+        padding: 30px 15px 15px;
+    }
+
+    .footer-col h3,
+    .footer-colabout h3 {
+        font-size: 22px;
+    }
+
+    .footer-col p,
+    .footer-col li {
+        font-size: 13px;
+    }
+
+    .footer-bottom {
+        font-size: 11px;
+    }
+}
+
+
+/* Small Phones */
+@media (max-width: 400px) {
+
+    .hero-text h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero-description,
+    .hero-description1 {
+        padding: 15px;
+    }
+
+    .btn,
+    .bton {
+        font-size: 14px;
+        padding: 10px 20px;
+    }
+
+    .feature-box {
+        padding: 15px;
+    }
+}

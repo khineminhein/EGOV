@@ -1,0 +1,333 @@
+ *{
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+      background-color: #4b4b6b;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 420px;
+      background: #ffffff;
+      border-radius: 16px;
+      padding: 30px 25px;
+      text-align: center;
+    }
+    .success {
+      width: 80px;
+      height: 80px;
+      background: #2aad49;
+      color: white;
+      border-radius: 50%;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 40px;
+      margin: 0 auto 20px;
+    }
+
+    h1 {
+      font-size: 24px;
+      color: #222;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-size: 18px;
+      color: #666;
+      margin-bottom: 25px;
+      font-weight: normal;
+    }
+
+    .details {
+      background: #f7f9fc;
+      border-radius: 12px;
+      padding: 18px;
+      text-align: left;
+      margin-bottom: 25px;
+    }
+
+    .details p {
+      display: flex;
+      justify-content: space-between;
+      margin: 12px 0;
+      font-size: 15px;
+      color: #444;
+      border-bottom: 1px solid #eee;
+      padding-bottom: 8px;
+    }
+
+    .details p:last-child {
+      border-bottom: none;
+    }
+
+    .label {
+      font-weight: bold;
+      color: #333;
+    }
+
+    .text {
+      color: #2aad49;
+      font-size: 18px;
+      font-weight: bold;
+      margin-bottom: 25px;
+    }
+
+    .btn {
+      width: 100%;
+      background: #2aad49;
+      color: white;
+      text-decoration: none;
+      padding: 14px;
+      border-radius: 10px;
+      font-size: 16px;
+      font-weight: bold;
+      transition: 0.3s ease;
+    }
+
+    .btn:hover {
+      background: #23963d;
+      transform: translateY(-2px);
+    }
+
+  /* =========================================
+   RESPONSIVE DESIGN FOR ALL DEVICES
+========================================= */
+
+/* Large Screens (1200px and below) */
+@media (max-width: 1200px) {
+
+    .hero {
+        padding: 0 30px;
+    }
+
+    .hero-image {
+        width: 450px;
+        height: 320px;
+    }
+
+    .hero-text h1 {
+        font-size: 2.7rem;
+    }
+}
+
+
+/* Tablets & Small Laptops */
+@media (max-width: 992px) {
+
+    .navbar {
+        width: 92%;
+        padding: 12px 25px;
+    }
+
+    .hero-flex-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 500px;
+        height: auto;
+    }
+
+    .hero-text h1 {
+        font-size: 2.4rem;
+    }
+
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .footer-container {
+        gap: 30px;
+    }
+}
+
+
+/* Tablets */
+@media (max-width: 768px) {
+
+    body{
+        overflow-x: hidden;
+    }
+
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+        width: 95%;
+        border-radius: 20px;
+        padding: 15px;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        padding: 0 20px;
+        margin: 40px auto;
+    }
+
+    .hero-text h1 {
+        font-size: 2rem;
+    }
+
+    .hero-text .subtitle {
+        font-size: 1rem;
+    }
+
+    .hero-description,
+    .hero-description1 {
+        margin: 20px 0;
+        padding: 25px;
+    }
+
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-box {
+        margin: 10px 0;
+    }
+
+    .btn,
+    .bton {
+        font-size: 16px;
+        padding: 12px 25px;
+    }
+
+    .footer-container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-colabout {
+        padding-right: 0;
+    }
+
+    .footer-colabout h3 {
+        justify-content: center;
+    }
+}
+
+
+/* Mobile Phones */
+@media (max-width: 576px) {
+
+    .logo img {
+        height: 35px;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .nav-links li {
+        width: 100%;
+        text-align: center;
+    }
+
+    .nav-links a {
+        display: block;
+        padding: 10px;
+    }
+
+    .dropdown-menu {
+        position: static;
+        width: 100%;
+        margin-top: 10px;
+        box-shadow: none;
+    }
+
+    .hero-text h1 {
+        font-size: 1.7rem;
+        line-height: 1.3;
+    }
+
+    .hero-text .subtitle {
+        font-size: 0.95rem;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 320px;
+    }
+
+    .hero-description,
+    .hero-description1 {
+        font-size: 0.95rem;
+        padding: 20px;
+    }
+
+    .btn,
+    .bton {
+        width: 100%;
+        max-width: 260px;
+    }
+
+    .feature-box {
+        padding: 20px;
+    }
+
+    .feature-box .icon {
+        font-size: 32px;
+    }
+
+    .feature-box h3 {
+        font-size: 1.1rem;
+    }
+
+    .footer {
+        padding: 30px 15px 15px;
+    }
+
+    .footer-col h3,
+    .footer-colabout h3 {
+        font-size: 22px;
+    }
+
+    .footer-col p,
+    .footer-col li {
+        font-size: 13px;
+    }
+
+    .footer-bottom {
+        font-size: 11px;
+    }
+}
+
+
+/* Small Phones */
+@media (max-width: 400px) {
+
+    .hero-text h1 {
+        font-size: 1.5rem;
+    }
+
+    .hero-description,
+    .hero-description1 {
+        padding: 15px;
+    }
+
+    .btn,
+    .bton {
+        font-size: 14px;
+        padding: 10px 20px;
+    }
+
+    .feature-box {
+        padding: 15px;
+    }
+}
